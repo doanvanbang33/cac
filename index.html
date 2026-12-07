@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#03091e">
+  <title>THU TRANG CHRISTMAS TREE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Bầu trời đêm Giáng Sinh: sao nền, tuyết rơi và hạt sáng lấp lánh -->
+  <canvas id="festive-canvas" aria-hidden="true"></canvas>
+
+  <!-- Hiệu ứng cực quang và ánh sáng huyền ảo -->
+  <div class="ambient-sky" aria-hidden="true">
+    <div class="aurora aurora--left"></div>
+    <div class="aurora aurora--right"></div>
+    <div class="moon-glow"></div>
+  </div>
+
+  <!-- Khung thiệp Giáng Sinh trung tâm -->
+  <main class="card-stage">
+    <header class="card-header">
+      <p class="eyebrow">Merry Christmas &amp; Happy Holidays</p>
+    </header>
+
+    <section class="tree-section" aria-label="Cây thông Noel THU TRANG">
+      <!-- Hào quang nền phía sau cây thông -->
+      <div class="tree-backlight" aria-hidden="true"></div>
+
+      <!-- Khối cây thông với hiệu ứng fade-in & zoom-in khi tải trang -->
+      <div class="tree-wrapper" id="tree-wrapper">
+        <!-- Ngôi sao vàng phát sáng và tỏa hào quang trên đỉnh -->
+        <button
+          type="button"
+          class="top-star"
+          id="top-star"
+          aria-label="Ngôi sao Giáng Sinh - chạm để tỏa ánh sáng"
+          title="Chạm để thắp sáng phép màu Giáng Sinh"
+        >
+          <span class="star-halo" aria-hidden="true"></span>
+          <span class="star-rays" aria-hidden="true"></span>
+          <svg class="star-svg" viewBox="0 0 100 100" aria-hidden="true">
+            <defs>
+              <radialGradient id="starGold" cx="50%" cy="45%" r="55%">
+                <stop offset="0%" stop-color="#fffbeb" />
+                <stop offset="35%" stop-color="#fde047" />
+                <stop offset="75%" stop-color="#f59e0b" />
+                <stop offset="100%" stop-color="#d97706" />
+              </radialGradient>
+            </defs>
+            <polygon
+              fill="url(#starGold)"
+              points="50,5 62.5,34.5 94.5,37.5 70,58.5 77.5,90 50,73 22.5,90 30,58.5 5.5,37.5 37.5,34.5"
+            />
+            <polygon
+              fill="#ffffff"
+              opacity="0.55"
+              points="50,15 57.5,37 80,39.5 62.5,54 67.5,76 50,64 32.5,76 37.5,54 20,39.5 42.5,37"
+            />
+          </svg>
+        </button>
+
+        <!-- Cây thông hình tam giác cân tạo hoàn toàn từ các chữ cái T, H, U, T, R, A, N, G -->
+        <div
+          class="letter-tree"
+          id="letter-tree"
+          role="img"
+          aria-label="Cây thông Noel hình tam giác cân được kết từ các chữ cái T, H, U, T, R, A, N, G"
+        ></div>
+      </div>
+
+      <!-- Tên THU TRANG neon phát sáng và chuyển màu cầu vồng liên tục -->
+      <div class="name-showcase">
+        <h1 class="neon-rainbow-name" data-text="THU TRANG">THU TRANG</h1>
+        <div class="ornament-divider" aria-hidden="true">
+          <span></span>
+          <i>✦</i>
+          <span></span>
+        </div>
+        <p class="holiday-wish">Giáng Sinh An Lành • Ấm Áp • Lung Linh Hạnh Phúc</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
